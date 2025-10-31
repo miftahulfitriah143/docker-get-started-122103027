@@ -34,7 +34,7 @@ export function AddItemForm({ onNewItem }) {
                     value={newItem}
                     onChange={(e) => setNewItem(e.target.value)}
                     type="text"
-                    placeholder="Hard Carry your day! 💪 What’s the plan?"
+                    placeholder="Hard Carry your day! What’s the plan?"
                     aria-label="New item"
                 />
                 <Button
